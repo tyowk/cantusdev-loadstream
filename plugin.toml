@@ -1,8 +1,8 @@
 name = "cantus-loadstream"
 manifest_version = 1
-version = "0.2.0"
+version = "0.4.0"
 author = "Tyo"
-description = "Plugin-only NodeLink-style loadstream passthrough endpoint for Cantus"
+description = "Plugin-only NodeLink-style PCM/WAV/passthrough loadstream endpoint for Cantus"
 
 [runtime]
 kind = "ipc_process"
